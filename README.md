@@ -34,5 +34,10 @@ Select the specific frame while generating code using Anima plugin.
 
 CODE:
 OUTPUT:
+
+<img width="691" height="517" alt="Screenshot 2026-12-11 084330" src="https://github.com/user-attachments/assets/73b83948-a5ed-44ea-b347-cb66e1c274bd" />
+<img width="685" height="513" alt="Screenshot 2026-12-11 084347" src="https://github.com/user-attachments/assets/964538af-08d7-494a-8442-814ebf0c1448" />
+
+
 RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
